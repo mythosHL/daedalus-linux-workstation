@@ -3,7 +3,7 @@
 | Item | Recorded configuration |
 | --- | --- |
 | Device in SSD photos | Dell Inspiron-branded laptop; exact model not yet confirmed |
-| Earlier workstation experiment | Samsung Chromebook 2 XE500C12 (historical development stage; do not assume same physical machine) |
+| Earlier workstation experiment | Samsung Chromebook 2 XE500C12 (earlier hardware experimentation) |
 | Reported CPU | Intel Celeron 723, 1.20 GHz, 1 core; cross-check on migrated laptop |
 | RAM | Approximately 1.9 GiB usable |
 | Original drive | Seagate ST9320325AS, 320 GB HDD |
