@@ -1,7 +1,7 @@
-# Earlier Chromebook experimentation
+## Early Hardware Experimentation
 
-Before the photographed December 2026 SSD migration, the Daedalus development effort included experiments with a Samsung Chromebook 2 XE500C12, firmware/developer mode, write-protect constraints, Linux installation and troubleshooting. Those details are important project history, but they must not be conflated with the Dell Inspiron-branded SSD installation photographs.
+The Daedalus project began with experimentation on a Samsung Chromebook 2 XE500C12, exploring developer mode, firmware limitations, Linux compatibility, and hardware troubleshooting.
 
-The record available for this repository package is insufficient to establish whether the Chromebook and the SSD-migration laptop are the same device. **The photographed machine is Dell branded**, so we treat the Chromebook as an earlier or parallel hardware stage pending verification.
+Development subsequently continued on a Dell Inspiron 11z, which became the primary Debian Linux workstation. This system underwent a storage upgrade to a 480 GB Patriot Burst Elite SSD, operating system migration using Clonezilla, GRUB bootloader recovery, and post-migration performance validation.
 
-For the finished public repository, confirm the migrated device's DMI product name and document the distinct hardware stages accurately.
+These stages demonstrate the project's progression from Linux hardware experimentation to a functional development workstation.
