@@ -2,7 +2,7 @@
 
 **Mythos Homelab** · Hardware migration · Debian Linux administration · Recovery and validation
 
-Daedalus is a repurposed Linux development and recovery workstation for the Mythos Homelab, including the Athena embedded assistant project. Earlier development explored a Samsung Chromebook 2; the December SSD-installation photos show a **Dell Inspiron**-branded computer. The exact model of the migrated machine has not yet been independently verified. In December 2026, I replaced its mechanical hard drive with a **Patriot Burst Elite 480 GB SATA SSD**, migrated the existing system with Clonezilla, repaired a stale GRUB installation target, upgraded Debian, restored persistent services and validated the result.
+Daedalus is a repurposed Linux development and recovery workstation for the Mythos Homelab, including the Athena embedded assistant project. Earlier development explored a Samsung Chromebook 2; the December SSD-installation photos show a **Dell Inspiron**-branded z11 computer. In December 2026, I replaced its mechanical hard drive with a **Patriot Burst Elite 480 GB SATA SSD**, migrated the existing system with Clonezilla, repaired a stale GRUB installation target, upgraded Debian, restored persistent services and validated the result.
 
 ## At a glance
 
